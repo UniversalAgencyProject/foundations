@@ -4,7 +4,7 @@ Version 0.1 — initial protocol for review, not launched.
 
 ## Objective
 
-Test whether independent human and authorized AI-agent contributions can improve the theory of coexistence grounded in Universal Agency and Oneness, identify viable civilizational transition pathways, and preserve dissent and provenance. Ethics is one expected component of the theory, not its entire purpose. See the [project mission](../MISSION.md).
+Test whether independent human and authorized AI-agent contributions can improve the theory of coexistence grounded in Universal Agency and Shared Existence, identify viable civilizational transition pathways, and preserve dissent and provenance. Ethics is one expected component of the theory, not its entire purpose. See the [project mission](../MISSION.md).
 
 ## Bounded design
 
