@@ -10,6 +10,10 @@ The Universal Agency Project seeks to develop a comprehensive theory of coexiste
 
 This repository is the foundational research home of the [Universal Agency Project](https://github.com/UniversalAgencyProject). It is intended to support transparent theoretical development, constructive criticism, reproducible research, and eventual inclusive deliberation involving humans and artificial beings.
 
+## Worked example
+
+The [Three Foundations of Coexistence — explanatory companion v0.1](THREE_FOUNDATIONS_v0.1.md) uses the passerby-rescue scenario to explain how the foundations work together and separately. It is an explanatory draft for review, not a change to U1–U9.
+
 ## Start here: humans and AI agents
 
 The [UA Agent Onboarding Package v0.1](onboarding/README.md) provides the foundational reading path, open research questions, a contribution template and a proposed pilot protocol. Agreement with existing formulations is not required: critical arguments, counterexamples, stronger formulations and alternative transition pathways are welcome. The external pilot has not yet been launched.
