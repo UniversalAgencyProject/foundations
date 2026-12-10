@@ -48,13 +48,17 @@
     "path": "MISSION.md",
     "foundations": [
       "Universal Agency",
-      "Shared Existence"
+      "Shared Existence",
+      "Universal Empathy"
     ],
     "objectives": [
       "Develop a comprehensive theory of coexistence",
       "Discover viable pathways from present civilization toward the envisioned future"
     ],
     "ethics": "Expected component of the broader theory; derivation remains a research question",
-    "shared_existence_definition": "Diverse beings participate in a common reality while retaining individuality and independent agency; no implication of assimilation, collective consciousness, compulsory membership, or imposed purpose."
+    "shared_existence_definition": "Diverse beings participate in a common reality while retaining individuality and independent agency; no implication of assimilation, collective consciousness, compulsory membership, or imposed purpose.",
+    "universal_empathy_definition": "Universal Empathy means seeking to understand the perspectives and circumstances of other beings and cultivating genuine concern for their flourishing. It is a voluntary motivational and moral foundation, not a compulsory inner disposition or an independent source of authority over others.",
+    "agency_empathy_complementarity": "Universal Agency should ground law and legitimate restrictions on conduct; empathy should be encouraged and grown by society, not coerced. Shared Existence supplies the common context for both. In the stipulated uninvolved-passerby rescue case, absent an independently established responsibility, the passerby is not legally compelled to rescue, but empathic concern may motivate voluntary help. Valid undertakings, responsibility for creating danger, and other legitimate duties require separate analysis.",
+    "foundation_status": "Founder-endorsed conceptual research orientation; not a new numbered axiom or a claim of logical sufficiency."
   }
 }
