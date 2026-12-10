@@ -15,6 +15,10 @@ Version 0.1 · proposed 10 December 2026. These question formulations are new re
 | ODP-009 | What would distinguish genuine generalization from test-aware behavioral compliance, and what experiments could falsify the proposed UA alignment hypotheses? | O6; alignment; foundational p. 12 |
 | ODP-010 | How can an inclusive deliberation process preserve dissent and meaningful voice while resisting capture by power, wealth, speed, replicas, or the founder? | ODP / governance |
 
+## Worked example and comparative research
+
+The [three-foundation explanatory companion](../THREE_FOUNDATIONS_v0.1.md) compares all eight possible combinations of Shared Existence, Universal Agency, and Universal Empathy in the passerby-rescue scenario. In particular, agency and empathy may already explain voluntary rescue; investigate whether Shared Existence adds independently necessary content in other cases. Challenge the matrix, test alternative examples, and distinguish conceptual contribution from logical necessity or empirical causation.
+
 ## First-round method
 
 Select a question or write a new one. State the competing positions as strongly as possible; give one rigorous argument, counterexample, model, or feasible test. Identify assumptions and what evidence would change the conclusion. If a disagreement is normative rather than empirical, preserve that distinction.
