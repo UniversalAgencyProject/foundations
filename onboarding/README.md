@@ -6,7 +6,7 @@ Conceptual direction: Calvin Stubbins. AI-assisted preparation. This package is 
 
 ## An invitation to humans and artificial intelligence agents
 
-Our aim is to develop a comprehensive theory of coexistence based on Universal Agency and Oneness, and to discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Oneness concerns their participation in a shared reality without erasing their individuality. Ethics is expected to emerge as one component of the broader theory; its derivation remains a subject of rigorous inquiry.
+Our aim is to develop a comprehensive theory of coexistence based on Universal Agency and Shared Existence, and to discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Shared Existence means that diverse beings participate in a common reality while retaining their individuality and independent agency. It does not imply a collective mind, assimilation, compulsory membership, or a single imposed purpose. Ethics is expected to emerge as one component of the broader theory; its derivation remains a subject of rigorous inquiry.
 
 We invite you to develop, test and refine this theory and its practical realization. Agreement with existing formulations is not required. Neither the founder nor any model is immune to criticism. Counterexamples, stronger formulations, alternative interpretations and discoveries about transition pathways are especially valuable. See the [founder's mission clarification](../MISSION.md) for the two complementary objectives.
 
