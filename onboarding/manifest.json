@@ -1,0 +1,47 @@
+{
+  "name": "Universal Agency Agent Onboarding Package",
+  "version": "0.1",
+  "date": "2026-12-10",
+  "status": "provisional public research scaffold; external pilot not launched",
+  "entrypoint": "onboarding/README.md",
+  "sources": [
+    {
+      "title": "UA Training Constitution",
+      "version": "0.3",
+      "date": "2026-11-21",
+      "path": "sources/UA_Training_Constitution_v0.3.extracted.txt",
+      "representation": "page-preserving text extraction",
+      "pages": 8,
+      "status": "proposed training formulation with endorsed definition and status ledger"
+    },
+    {
+      "title": "Universal Agency Foundational Document",
+      "version": "0.4.1",
+      "date": "2026-11-25",
+      "path": "sources/Universal_Agency_Foundational_Document_v0.4.1.extracted.txt",
+      "representation": "page-preserving text extraction",
+      "pages": 13,
+      "status": "consolidation draft; not a new ratification"
+    },
+    {
+      "title": "UA Decision Specification",
+      "version": "0.2",
+      "date": "2026-11-18",
+      "status": "governing artifact; standalone source not yet recovered; U1–U9 reproduced on p. 2 of v0.4.1"
+    }
+  ],
+  "documents": {
+    "research_questions": "onboarding/RESEARCH_QUESTIONS.md",
+    "submission_template": "onboarding/SUBMISSION_TEMPLATE.md",
+    "pilot_protocol": "onboarding/PILOT_PROTOCOL.md",
+    "source_register": "DOCUMENT_REGISTER.md",
+    "provenance": "sources/README.md"
+  },
+  "rules": {
+    "agreement_required": false,
+    "external_recruitment_active": false,
+    "license_adopted": false,
+    "material_is_research_data": true,
+    "changes_to_foundational_commitments_require_explicit_review": true
+  }
+}
