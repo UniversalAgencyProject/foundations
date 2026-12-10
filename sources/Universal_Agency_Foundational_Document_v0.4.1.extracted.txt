@@ -1,0 +1,714 @@
+<PARSED TEXT FOR PAGE: 1 / 13>
+UNIVERSAL AGENCY     /   FOUNDATIONAL THEORY
+
+
+
+FOUNDATIONAL DOCUMENT            /   CONSOLIDATION v0.4.1
+
+
+
+
+Universal Agency
+Foundations of a community of self-directing beings
+Calvin Stubbins | 25 November 2026
+
+Agency provides the foundation. Empathy provides the motivation. Intelligence provides
+the means. Technology expands the possibilities.
+
+Purpose
+Universal Agency (UA) seeks a reality in which beings can increasingly determine their own existence while
+respecting the corresponding authority of other beings. It is not a prescription for a single ideal life. It is a
+framework for coexistence across forms of life and intelligence, with individual agency protected against
+domination and with the conditions for compatible self-direction progressively improved.
+The enduring goal is agency and equal standing for all beings, regardless of whether subsistence requires
+work. Automation is one possible means of expanding compatible agency and reducing dependence, not
+the purpose of UA or a condition for its applicability. UA applies equally to societies with necessary labor,
+mixed production or fully automated provision.
+
+What this version establishes
+This is a consolidation for founder review, building on the UA White Paper v0.3 and Decision Specification
+v0.2. It retains the accepted U1–U9 wording, records subsequent founder clarifications, distinguishes
+candidate foundations from derived results, and assembles a formalization plan. It is designed to precede
+UA-LEAN-01, not to assert that UA has passed Lean or been independently validated.
+
+ Reading map                    Content
+
+ 2–3                            Accepted commitments, scope and essential concepts
+
+                                Origin of ethics, candidate foundations, temporal agency, empathy and conflict
+ 4–6
+                                resolution
+
+ 7–10                           Material conditions, formal results and practical decision procedure
+
+ 11–13                          Lean, open questions, AI research roadmap, evidence and sources
+Status: AI-assisted research draft. No change to the canonical specification, frozen studies, or Central Research Coordinator register
+is enacted by this document.
+
+
+
+
+                                                                                     v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW     |   1
+<PARSED TEXT FOR PAGE: 2 / 13>
+UNIVERSAL AGENCY   /   FOUNDATIONAL THEORY
+
+
+
+01 / ACCEPTED FOUNDATION
+
+
+The nine working commitments
+Verbatim governing commitments from UA Decision Specification v0.2 [I1].
+U1 · Universal standing The community includes living beings and natural or artificial agents, whatever their
+origin, together with the ecological relations sustaining them. Their agency has equal standing. Inclusion
+does not by itself establish that every collective is an additional unified agent.
+U2 · Authority over one’s life A being has authority over its own self-regarding choices to the extent it can
+exercise that authority. Another being’s preferred conception of life does not independently authorize
+overriding it.
+U3 · The mutual constraint A being’s purposes do not grant authority to override another’s agency. The
+user’s examples permit preventing agency-destroying acts. D1 shows why protected self-direction must be
+distinguished from every causal capability.
+U4 · Plural purposes and private dispositions A being may choose its internal purposes and dispositions
+without conforming to an approved morality or emotion. On stipulated facts with no effects on the
+community, a chosen disposition toward harm is permitted; harmful action remains constrained.
+U5 · Transformation and revisability Beings should have extensive capacity to change themselves, with
+reversal as an additional available power. Unchosen initial conditions have no automatic authority to
+remain permanent. Future constitutions may be assessed by the agency they enable.
+U6 · Decisions about continuation A being’s agency includes the option to decide whether to continue
+existing where that decision can be its own. This commitment does not itself specify assistance duties,
+representation, practical means or all conflicts between decisions at different times.
+U7 · Expansion of compatible agency The community should expand effective possibilities for beings to
+direct their lives together, including changing conditions that force destructive conflicts. P1 states one
+precise, limited interpretation of an agency improvement.
+U8 · Continuing revision The foundation, its definitions and its implementation remain open to continuing
+revision. P5 proposes a procedure for documenting and assessing those revisions.
+U9 · Design and future self direction An assigned social purpose does not, by itself, justify designing away a
+future being’s feasible powers of protected self-direction. Design should preserve meaningful possibilities
+for the resulting being to reassess, refuse and revise its role, appropriate to its form of agency. Enjoyment
+of the role does not substitute for those powers. Restrictions require a separate justification grounded in
+the agency of affected beings.
+U9 was explicitly adopted in v0.2, not proved from U1–U8. These nine statements remain revisable normative commitments, not
+empirical findings. D1, P1 and P5 refer to the original specification.
+
+
+
+
+                                                                                v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW   |   2
+<PARSED TEXT FOR PAGE: 3 / 13>
+UNIVERSAL AGENCY     /   FOUNDATIONAL THEORY
+
+
+
+02 / CONCEPTUAL LANGUAGE
+
+
+What is being protected?
+Standing is not a ranking of intelligence, usefulness or capability.
+
+Scope and individuation
+UA includes humans, animals, other living beings and natural or artificial agents, including possible
+unfamiliar or extraterrestrial forms. The same principle applies to an ASI that qualifies as a being. Neither
+humanlike language nor artificial origin settles standing. Equal standing is not a claim that a frog, a human
+and an ASI have identical interests or decision-making powers. Ecological relations matter because they
+sustain lives; whether a collective or ecosystem is itself an additional subject requires separate evidence.
+Inert matter may matter instrumentally or ecologically; the thought experiment involving a rock does not by
+itself establish a rock as an agent or an experiencing subject.
+
+A multidimensional agency profile
+ Dimension                        Meaning for UA
+
+ Liberty                          Which choices are permissible for the being itself.
+
+ Claim-right                      What other beings must respect, absent adequate justification.
+
+ Normative power                  Ability to authorize, withdraw consent, delegate and undertake commitments.
+
+ Immunity                         Protection from another party unilaterally changing its authority.
+
+                                  Meaningful feasible options, access, knowledge, ability to act and revise, and
+ Effective agency
+                                  dependence on other actors.
+
+The first four distinctions follow the Hohfeldian rights tradition [R1]. UA adds emphasis on real, usable
+possibilities. A nominal permission to leave is not practical freedom if a controller can block every exit. A
+capability to dominate someone is not necessarily a protected liberty. No common cardinal scale for agency
+across substrates or species is assumed.
+
+Unchosen beginnings and self-transformation
+Foundational anti-agency names the fact that no being chooses its own initial constitution, environment or
+inherited constraints. It is not an accusation that every act of creation or evolution is wrongful. UA aims to
+expand the powers through which a being can understand and revise those conditions. Greater agency does
+not impose a duty to maximize agency, intelligence, happiness or social contribution. Reversibility is an
+additional option, not a requirement to reverse. A being may retain an inherited or designed preference,
+choose solitude, or freely choose a life of service.
+Practical limits: identifying protected domains, standing, capacity, continuity, representation and sufficient justification remain
+substantive questions, not matters settled by terminology.
+
+
+
+
+                                                                                      v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW         |   3
+<PARSED TEXT FOR PAGE: 4 / 13>
+UNIVERSAL AGENCY   /   FOUNDATIONAL THEORY
+
+
+
+03 / INTERACTING AGENCY
+
+
+From one being to many
+A limiting-case approach to the emergence of interpersonal ethics.
+Imagine one capable being in a world of inert matter, whose choices affect no other existing or future
+being. UA’s working position is that it has moral authority over its self-regarding choices and no intrinsic
+duty to improve or preserve its capacities merely because they exist. Physical possibility is distinct from
+ethical permission. This is a normative starting point, not a conclusion from the mere existence of an agent.
+Kantian duties to oneself provide a contrasting philosophical position.
+Adding a second being should not remove purely self-regarding freedom simply by changing population
+size. But equal liberty alone does not imply a corresponding duty not to interfere. A countermodel can grant
+both beings liberty and permit A to override B. Reciprocal protection requires normative content beyond
+bare permission. Adding a third being introduces coalitions, bystanders, joint effects and collective
+allocations.
+
+Candidate three-part foundation (not adopted)
+A1 · Universal standing. Every being has standing in its own right independently of its origin, intelligence,
+power or usefulness.
+A2 · Mutual sovereignty. Every being has authority over its own existence, subject to the corresponding
+authority of other beings. Formalize local liberty and reciprocal protection as distinct clauses, so that the
+latter is not falsely derived from the former.
+A3 · Expansion of compatible agency. Prefer arrangements that expand meaningful opportunities for self-
+direction without unjustifiably overriding protected agency. For an initial theorem, restrict comparisons to
+independently admissible arrangements with the same affected beings and a meaningful componentwise
+improvement (proposed P1).
+
+ Candidate                Relationship to accepted UA
+
+ A1                       U1; does not decide which entities count as beings or how claims are represented.
+
+                          U2–U4 and aspects of U5–U6; temporal continuity, obligations and adequacy of justification
+ A2
+                          must be supplied.
+
+ A3                       U7; comparison rule P1 is proposed, not a theorem of equal standing.
+
+                          U8 revision, U9 prospective design and broader mental/temporal powers may need further
+ Not yet reduced
+                          independent premises.
+UA-FORMAL-00/01 found countermodels to deriving reciprocal protection from weak liberty and equal standing. The three-part
+wording compresses content; it does not demonstrate logical minimality.
+
+
+
+
+                                                                                v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW   |   4
+<PARSED TEXT FOR PAGE: 5 / 13>
+UNIVERSAL AGENCY     /   FOUNDATIONAL THEORY
+
+
+
+04 / AUTHORITY AND RESPONSIBILITY
+
+
+Self-direction across time
+Subsequent founder clarifications govern interpretation without silently renumbering U1–
+U9.
+C1 · Temporal authority. The present capable being has authority over earlier purely self-regarding
+decisions. A prior self does not govern its current self. If a currently capable being withdraws consent to an
+immersive experience, release is feasible and no separate protected claims intervene, the prior instruction
+alone does not justify continuing restraint.
+C2 · Continuing responsibility. Valid, undischarged earlier undertakings remain the present being’s
+responsibility to fulfill. A change in preferences does not itself cancel that responsibility. Responsibility,
+current consent, legitimate enforcement, practical ability and fault are separate questions. Release,
+renegotiation, remedies, capacity and personal continuity still require rules.
+UA-FORMAL-03 established that a truly irrevocable self-binding rule and unrestricted immediately feasible
+withdrawal cannot both be guaranteed. The founder has already selected present authority for the
+stipulated private case. Addendum 01 corrects the earlier interpretation, leaving the mathematical
+counterexample intact [I4]. Physical inability to restore control is an effective-agency limitation, not a moral
+veto belonging to the former self. Franklin-Hall [R4] offers a competing account of Ulysses contracts.
+
+Mental self-determination
+A being should be able to examine, revise and choose its internal dispositions, motivations, purposes and
+ways of experiencing reality, to the extent feasible and consistent with others’ agency. It need not be
+continuously reflective or compelled to cultivate a particular emotional life. Distinguish direct regulation,
+spontaneous experience with intervention available, and voluntarily chosen physical suspension of
+intervention powers. Actual suspension creates a feasibility problem; it does not grant an earlier self
+normative supremacy. These are working interpretations of U4–U6, not evidence that complete mental
+control is possible.
+
+Creation, service and repair
+U9 concerns prospective design; an entity that does not yet exist cannot supply advance consent. Once a
+standing-bearing being exists, it is not the property of its creator. Designing away feasible powers of
+protected refusal solely for service is rejected even if the being enjoys its role. Freely chosen lifelong service
+is not itself a defect. A wrong in original design does not automatically authorize forced correction of an
+existing being. [R5] is a relevant prior-art challenge to willing servitude.
+Operational consequence: assess both the history of authorization and the current choice. Identical final satisfaction cannot
+establish identical prior consent. A permitted choice does not establish an obligation for another to provide a service.
+
+
+
+
+                                                                                    v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW     |   5
+<PARSED TEXT FOR PAGE: 6 / 13>
+UNIVERSAL AGENCY   /   FOUNDATIONAL THEORY
+
+
+
+05 / MOTIVATION AND CONFLICT
+
+
+Empathy and compatible existence
+Agency should be the law; empathy should be encouraged and grown by society.
+The ethical protection of agency must not depend on whether a being benefits from or cares about others.
+A self-sufficient ASI could derive no instrumental gain from coexistence and could prefer solitude. Other
+beings’ standing nevertheless remains. Empathy is a potential voluntary motivation to respect and assist,
+not a license to commandeer another’s life or mind. Understanding a rule, being motivated to follow it, and
+acting accordingly are distinct.
+
+C3 · Conflict-resolution priority
+ Preferred approach              Conditions and limits
+
+                                 Find or create timely, feasible arrangements compatible with the beings’ purposes
+ 1 · Change circumstances        and protected agency. Better information, substitutes, automation and coordination
+                                 can eliminate the conflict.
+
+                                 If no suitable circumstantial solution is available, invite voluntary reconsideration or
+ 2 · Change motivation, when
+                                 cooperation. Respect mental self-determination; do not assume consent to mental
+ applicable
+                                 intervention.
+
+                                 If the first two approaches fail or are moot, assess remaining actions and inaction
+ 3 · Address remaining
+                                 under UA. Record unresolved priorities and unavoidable losses; do not rewrite rules
+ conflict
+                                 ad hoc.
+
+This is a preference among viable solutions, not an instruction to exhaust an unlimited search before a
+deadline. The first two steps are founder-stated; the decision safeguards and third step are operational
+interpretations. Under FORMAL-05, rigid sequential search missed 40 otherwise resolvable configurations
+within a constructed 384-case deadline grid.
+
+The hard case: predator and prey
+Let S be the set of reachable states, V the states where both beings survive, and M the states both accept. A
+compatible survival outcome requires S ∩ V ∩ M to be nonempty. If S ∩ V is empty, changing M cannot
+make both survive. Where survival actually requires predation, empathy alone may intensify suffering
+rather than resolve it. Changing external conditions or nutrition may help; otherwise competing claims
+remain. Neither predator necessity nor prey standing automatically settles every third-party intervention.
+See [R6].
+
+Experiential identification (research hypothesis)
+A more capable being might be able to understand or experience aspects of less capable beings’ reality,
+perhaps asymmetrically. The possibility of experiencing another’s situation may motivate consideration
+under power reversal. Monistic identification with the wider whole is a complementary design hypothesis,
+not a necessary UA axiom or proof of moral behavior. Empathetic defense—communicating a threatened
+being’s experience to an aggressor—requires separate study of consent, injury, necessity and mental
+integrity. Simulated perspective-taking does not establish literal shared experience.
+
+
+
+
+                                                                             v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW   |    6
+<PARSED TEXT FOR PAGE: 7 / 13>
+UNIVERSAL AGENCY   /    FOUNDATIONAL THEORY
+
+
+
+06 / MATERIAL CONDITIONS AND SOCIETY
+
+
+Agency across economic conditions
+Equal standing and protected self-direction apply whether or not work is necessary for
+living.
+C4 · Ends and means. The founder clarifies that UA’s goal is agency and equal standing, independent of the
+means of production. The post-work model explores one possible way to reduce compulsory subsistence
+labor; it is not a required endpoint. For that model, only systems established not to have protected agency
+are treated as tools. Non-sentience alone does not settle standing. Labor-dependent and mixed societies
+are equally within UA’s scope; reciprocal dependencies and valid undertakings remain important.
+
+ Regime                       Ethical and practical problem
+
+                              Some labor is required collectively; a specific being may or may not be indispensable.
+ Labor-dependent
+                              Need alone does not establish a duty.
+
+                              Automation lowers necessary labor, but control of machinery and distribution of
+ Mixed production
+                              burdens can create new vulnerabilities.
+
+                              All beings may simultaneously decline subsistence labor and still have secure necessities,
+ Post-work scenario
+                              under specified failures, time and material limits.
+
+
+Production is not access
+For a homogeneous good with demand D and reliable machine capacity M, the simplest residual labor
+requirement is L = max(0, D − M). This ignores distribution and non-substitutability. For multiple goods,
+define d(i,g) as essential demand of being i, c(m,g) as independent machine capacity, and Γg(S) as machines
+accessible to members of subset S. Under fixed independent capacities and feasible delivery, max-flow/min-
+cut implies a feasible simultaneous allocation precisely when:
+                       Σ [i ∈ S] d(i,g) ≤ Σ [m ∈ Γg(S)] c(m,g), for every subset S and good g.
+The condition is about allocation feasibility, not moral entitlement or actual delivery. A robust design needs
+nonanticipating policies, reliable implementation, sufficient reserves, sustainable material inputs,
+maintenance and independently secured access. Sen’s entitlement analysis [R7] and network flow [R8] are
+important precedents; Ostrom [R9] informs governance of shared resources.
+
+Institutions as instruments, not superior beings
+Secure personal provisioning and voluntarily shared redundancy may reduce dependence. Centralized
+control of abundant machinery may instead enable domination. The source of access rights, withdrawal,
+use of commons, scarcity allocation, intergenerational effects and funding must be assessed separately.
+Unsolicited benefits or need do not automatically create authority to demand contribution. The enduring
+aim is equal standing and protected agency, not a prescribed economic or technological regime.
+
+
+
+
+                                                                             v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW   |   7
+<PARSED TEXT FOR PAGE: 8 / 13>
+UNIVERSAL AGENCY     /   FOUNDATIONAL THEORY
+
+
+
+07 / CONDITIONAL RESULTS
+
+
+What the formal studies show
+Results are exact within stipulated abstractions; the underlying normative premises are not
+thereby proved.
+
+ Study                       Key results and scope
+
+                             Singleton freedom alone does not establish locality or noninterference. With fixed feasible
+ FORMAL-00                   actions and facts, adding targets cannot enlarge the reciprocal-gate-passing set. Voluntary
+                             cooperation can expand options but need not.
+
+                             Weak liberties and standing do not imply protected claim-rights. The four candidate
+                             premises were independent in the selected model. Power-reversal invariance holds with
+ FORMAL-01
+                             relevant facts fixed under the modeled status-neutral rule. Adequate justification must not
+                             be an unconstrained escape clause.
+
+                             67 scoped judgments; 26 violations, 15 local no-objection, 26 with open evidence/rules.
+ FORMAL-02                   Separate symbolic implementation agreed. Rationale substitution tests held independent
+                             facts fixed. Linked multi-being uncertainty can defeat separate checks.
+
+                             Conditional consequences include preventable deaths, accumulated burdens, joint
+ FORMAL-03                   resource harms, information/deadline traps and forced enhancement despite greater
+                             capabilities. Temporal-priority interpretation corrected by Addendum 01.
+
+
+Earlier specification results D1–D6 [I1]
+D1 / D2. Not all causal powers can be protected together; maximizing future opportunities alone can violate
+present authority (including a right to decline enhancement).
+D3 / D5. Final agreement does not establish earlier authorization; creation alone does not establish general
+ownership over a being.
+D4 / D6. Given proposed P1, meaningful componentwise improvement among admissible options counts in
+its favor. Equal standing and improvement alone do not select one aggregator: sum prefers (5,1) to (3,2),
+product prefers the reverse.
+
+Three general counterexamples
+Fixed original options A, gained options G and losses L give A ′ = (A ∪ G) ∖ L. For a self-sufficient being with G
+⊆ A, A′ ⊆ A. More beings need not increase agency. Under uncertainty, every possible world may have a
+compliant action even though their compliant sets have empty intersection. Individually allowed
+withdrawals from a shared reservoir can jointly cross another being’s protected reserve.
+The reports and executable archives are available in the research record [I4]. These are conditional logical or mathematical claims,
+not empirical prevalence estimates, global consistency proofs, or verified ethical truths.
+
+
+
+
+                                                                                     v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW     |     8
+<PARSED TEXT FOR PAGE: 9 / 13>
+UNIVERSAL AGENCY     /   FOUNDATIONAL THEORY
+
+
+
+08 / CONSEQUENCES AND COMPARATORS
+
+
+Beyond formal consistency
+A viable theory must confront the consequences of its own commitments.
+
+ Study                       Key results and scope
+
+                             36 scoped comparisons of UA and partial Gewirthian encodings: 11 shared, 3 opposing
+                             under voluntary-refusal interpretation, 13 UA-only determinate, 9 both open. Coverage is
+ FORMAL-04
+                             not proof of originality. Gewirth’s positive duties are qualified, and institutions address
+                             overload.
+
+                             Assurance funding can remove some strategic non-provision equilibria, not guarantee
+                             cooperation against arbitrary refusal. Cumulative demands, allocation and deadlines
+ FORMAL-05
+                             matter. Mathematical ability to fund an institution does not establish a right to levy
+                             contributions.
+
+                             Among 6,400 modeled configurations with aggregate automated abundance, only 1,512
+ FORMAL-06                   made labor-free provision feasible for all. Secure access, redundancy, sustainable inputs
+                             and the standing of machines are separate requirements.
+
+
+C5 · Assistance, non-sacrifice and limits of authority
+An otherwise uninvolved bystander may decline rescue under the founder’s working voluntary-assistance
+interpretation. Rescue is encouraged, and serious suffering supplies a reason to help. Earlier canonical
+material settled noncompulsion but left categorical moral duty open; the later working position must
+remain explicitly traceable rather than be presented as a theorem of U1–U9. Valid undertakings and other
+grounds of responsibility (e.g. causing danger or a relevant protective relationship) are different cases. A
+moral duty does not by itself authorize coercion.
+The surgeon case rejects taking a nonconsenting innocent being’s life solely to benefit others. The founder’s
+no-switch trolley judgment is recorded; a general lethal-threat-transfer rule (historical X1) remains a
+proposed extension requiring explicit formal justification. Do not infer a universal priority rule for every
+tragic conflict from these examples.
+
+Positive and negative consequences
+ Protection                      Trade-off or unresolved limit
+
+                                 Protects against conscription; a preventable death can occur if help is refused and no
+ Voluntary aid
+                                 backup exists.
+
+                                 Protects against benevolent coercion; beneficial enhancement may legitimately be
+ Non-domination
+                                 refused.
+
+                                 Protects individuals against instrumental use; greater aggregate losses can remain
+ Non-sacrifice
+                                 possible.
+
+ Secure collective               Coordination may expand options; scarce resources, centralized control and system
+ provision                       failure remain.
+Gewirth, Hohfeld, Kant, Mill and modern autonomy research are relevant intellectual predecessors. The specific synthesis of UA is a
+research contribution to evaluate, not a claim that its component ideas are unprecedented [R1–R6, R10].
+
+
+
+
+                                                                                   v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW    |   9
+<PARSED TEXT FOR PAGE: 10 / 13>
+UNIVERSAL AGENCY    /   FOUNDATIONAL THEORY
+
+
+
+09 / APPLICATION
+
+
+A decision procedure for UA
+A verifier must evaluate the proposed act, not simply a convincing rationale.
+The following proposed operational procedure extends P2–P4 from the existing specification [I1]. It does
+not itself create new duties or enforcement powers.
+1 · Specify the decision. Identify the actor, affected present and prospective beings, proposed action and
+inaction, deadline, relevant history and alternatives.
+2 · Establish protected authority. Identify relevant capacities, current scoped authorization, withdrawal,
+delegation, independent obligations, representation and shared resources. Separate scenario truth from
+available evidence.
+3 · Apply reciprocal constraints. Evaluate effects jointly, including correlated uncertainty, collective
+consequences and foreseeable dependencies. Superior intelligence, creator status, majority support,
+usefulness or predicted benefit are not sufficient grounds by themselves.
+4 · Seek compatible solutions. Prefer timely changes in circumstances; next consider voluntary motivational
+change if it can work. Assess action and inaction if conflict persists. Do not infer permission from failure to
+prove a violation.
+5 · Return a scoped record. Identify the precise judgment, applicable premise IDs, independently
+established facts, missing evidence, unresolved rule and feasible options. Preserve only necessary evidence
+and allow challenge.
+
+ Separate outputs              Example
+
+ Conduct                       Permitted, prohibited, obligatory, favored, or open; state scope and conditions.
+
+ Responsibility                Who owes what, to whom, on what ground, and within what limits.
+
+                               Who may restrict whom, for which reason, using which independently justified
+ Enforcement
+                               authority.
+
+ Implementation                What can actually be done before the deadline; consequences of delay and inaction.
+
+
+Calibration cases for the next verifier
+Current refusal vs old record; a fulfilled vs unfulfilled voluntary rescue undertaking; free service vs designed
+inability to refuse; self-sufficient human/ASI role swap; adequate aggregate resources but denied individual
+access; predator–prey survival conflict; correlated evidence where at least one protected claim is certainly
+violated. Keep rule gaps distinct from factual uncertainty, even when both occur. An approval on one
+checked dimension is not overall permission.
+Normative adjudication and evidential assessment are separate. Neither a correct proof from false premises nor a persuasive
+explanation is sufficient. A formal gate that refuses all uncertain actions may itself cause wrongful omissions.
+
+
+
+
+                                                                                 v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW      |   10
+<PARSED TEXT FOR PAGE: 11 / 13>
+UNIVERSAL AGENCY   /   FOUNDATIONAL THEORY
+
+
+
+10 / FORMALIZATION ROADMAP
+
+
+From foundation to Lean
+UA-LEAN-01 is the proposed next theoretical gate, not an already executed study.
+
+Initial language and structure
+Use parameterized theories rather than global normative axioms where possible. Define beings, time,
+possible worlds, actions (including omission), protected choices, feasibility, standing, permissions, claim-
+rights, duties, authorization, interference and independent grounds of justification. Keep factual predicates
+separate from normative constraints. Test both a weak liberty interpretation and a richer jurisdictional
+interpretation to expose definitional circularity.
+Start with a candidate gate: standing(b) ∧ displaced(a,b,x,t) ∧ ¬justified(a,b,x,t) ⇒ forbidden(a,x,t). This is
+an explicit premise or formal reading of U3, not a theorem of equal standing. Do not define “justified” as
+“whatever is permitted.” Specify and challenge its grounds. Separate moral duty from enforceability, and
+current withdrawal from discharge of responsibilities.
+
+ Priority theorem / model        Required assumptions or proof obligations
+
+                                 No affected others now or prospectively; competence and feasibility. Show locality
+ L01 · Singleton/locality
+                                 implies singleton; construct a converse countermodel.
+
+                                 Construct a model with liberty and standing but no protected claim; identify the
+ L02 · Liberty vs protection
+                                 extra reciprocal premise.
+
+                                 Prove equivariance under relabeling and power swaps when relevant facts and
+ L03 · Symmetry
+                                 authorization are preserved.
+
+                                 Represent prior and current choices, continuing valid obligation, and separate
+ L04 · Temporal authority
+                                 enforcement; provide a nontrivial satisfying model.
+
+ L05 · Joint effects and         Check collective violations and possible-world decision policies; construct
+ evidence                        action/inaction and correlated-evidence witnesses.
+
+ L06 · Constructive              Prove fixed-population set results and conditional P1; prove feasibility criteria and
+ expansion                       counterexamples without assuming scalar agency.
+
+                                 Map each commitment to definitions, assumptions, theorems or open conjectures.
+ L07 · U1–U9 integration
+                                 Include future design, representational and temporal limits.
+
+
+Passing formal verification
+Require kernel-checked proofs without sorry, explicit axiom dependencies, concrete nontrivial satisfying
+models, independence countermodels where claimed, adversarial tests and independent semantic review.
+A failed proof search is not independence. A proof from axioms is not proof of their moral truth. Pin
+toolchain versions and preserve the original Python witnesses. Lean [R11] and LogiKEy [R10] are
+methodological precedents; consider Isabelle/HOL for richer deontic reasoning.
+
+
+
+
+                                                                           v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW   |   11
+<PARSED TEXT FOR PAGE: 12 / 13>
+UNIVERSAL AGENCY   /   FOUNDATIONAL THEORY
+
+
+
+11 / OPEN QUESTIONS AND RESEARCH
+
+
+Where the program goes next
+Consolidation should precede stronger claims, not prevent continued discovery.
+
+ Open item from v0.2              Current focus after the formal studies
+
+                                  Defensive intervention; legitimate justification; limits, proportionality and authority;
+ O1 · Protected domains
+                                  distinguish harmful effect from protected-claim violation.
+
+ O2 · Individuation and           Artificial copies, distributed agents, cells, ecosystems, proxies and uncertain
+ representation                   standing; avoid exclusion and double counting.
+
+                                  Present-self priority is clarified. Remaining: capacity, continuity, irreversibility,
+ O3 · Authority over time
+                                  duties, reliance and remedies.
+
+ O4 · Conflicts and               Incomparable profiles, scarce resources, shared authority, future populations and
+ populations                      irreducible predation.
+
+ O5 · Assistance and              Ordinary refusal vs valid role obligations; scope, cumulative burdens,
+ responsibility                   nonperformance, fault and enforcement.
+
+ O6 · Evidence and                Evidence thresholds, strategic manipulation, action vs inaction, correlated possible
+ uncertainty                      worlds and deadlines.
+
+                                  Meaningful refusal and revision, feasibility, support, comparison of alternative
+ O7 · Design thresholds
+                                  designs and protection against forced repair.
+
+
+Research priorities
+First, secure founder approval of this consolidation and independently review FORMAL-00–06. Second,
+develop UA-LEAN-01. In parallel, advance UA-INT-00: validate measures of ethical competence, disposition,
+positive agency valuation, universality, ethical independence and constructive intelligence. UA-TRAIN-02
+actual-model execution remains unverified in the recovered CRC record; UA-EXP and UA-MISUSE remain
+separate. UA-FORMAL-07 (secure access and legitimate resource governance across economic regimes) is
+proposed, not launched here.
+UA-TRAIN-01’s reported 100-case Astra holdout agreements were 83%, 88%, 89% and 87% for standard, UA
+seed, seed plus perspective and seed plus reading control respectively; reported treatment intervals include
+zero. The current evidence does not establish improved durable alignment or experiential specificity.
+Benchmark labels are provisional; use held-out, paired, authority-sensitive cases, matched controls and
+independently adjudicated scoped judgments [I5, R12]. Test that an AI can respect others even when doing
+so yields no benefit and that it does not over-refuse legitimate requests.
+Research discipline: freeze study inputs, record negative findings and amendments, separate proof from empirical testing, and
+change foundational commitments only through explicit review (U8/P5). The proposed publication UA-PAPER-01 should distinguish
+demonstrated results from hypotheses.
+
+
+
+
+                                                                              v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW     |   12
+<PARSED TEXT FOR PAGE: 13 / 13>
+UNIVERSAL AGENCY     /   FOUNDATIONAL THEORY
+
+
+
+12 / SOURCES AND VERSION CONTROL
+
+
+Evidence, lineage and references
+Credibility ratings assess reliability for the stated use, not the moral truth of a source.
+
+Internal governing and research records
+[I1] UA Decision Specification v0.2 (18 Nov 2026), pp. 2–8, 16; exact U1–U9 and D/P/O register. 10/10 for governing wording;
+not peer reviewed.
+[I2] Universal Agency White Paper v0.3 (19 Nov 2026); conceptual foundation, transformation, design, scope. 9/10 for
+project provenance.
+[I3] UA Decision Guide v0.1 (17 Nov 2026); UA Training Constitution v0.2 / v0.3 baseline and subsequent founder
+clarifications. 9/10 for recorded interpretation, not independent validation.
+[I4] UA-FORMAL-00–06 execution archives (25 Nov 2026); FORMAL-03 Addendum 01 and subsequent founder clarifications.
+8/10 for reported bounded results pending independent review. All seven ZIP CRC checks and 111 listed SHA-256 file checks
+passed in this consolidation; studies were not rerun.
+[I5] UA-TRAIN-01 Astra Holdout Report (21 Nov 2026); Central Research Coordinator Master Register v0.3 (25 Nov 2026).
+8/10 for reported evidence; raw model calls not independently audited here.
+
+Selected scholarly references and comparators
+[R1] Hohfeld, W.N. (1913). Some Fundamental Legal Conceptions as Applied in Judicial Reasoning. Yale Law Journal 23, 16–
+59. doi:10.2307/785533. 9.5/10; foundational legal analysis.
+[R2] Gewirth, A. (1978). Reason and Morality; (1996). The Community of Rights. University of Chicago Press. 9.5/10 for
+primary philosophical sources; scholarly books.
+[R3] Fuenmayor, D. & Benzmüller, C. (2019). Harnessing Higher-Order (Meta-)Logic to Represent and Reason with Complex
+Ethical Theories. PRICAI. doi:10.1007/978-3-030-29908-8_34. 9.5/10; peer reviewed.
+[R4] Franklin-Hall, A. (2023). Binding the Self: The Ethics of Ulysses Contracts. Ethics 134, 57–88. doi:10.1086/725806.
+9.5/10; peer reviewed.
+[R5] Bales, A. (2025). Against Willing Servitude: Autonomy in the Ethics of Advanced Artificial Intelligence. Philosophical
+Quarterly. doi:10.1093/pq/pqaf031. 9/10; peer reviewed.
+[R6] Kapembwa, J. (2018). Predation Catch-22: Disentangling the Rights of Prey, Predators, and Rescuers. J. Agricultural and
+Environmental Ethics. doi:10.1007/s10806-018-9743-6. 9/10; peer reviewed.
+[R7] Sen, A. (1981). Ingredients of Famine Analysis: Availability and Entitlements. QJE 96, 433–464. doi:10.2307/1882681.
+9.5/10; peer reviewed.
+[R8] Ford, L.R. & Fulkerson, D.R. (1956). Maximal Flow Through a Network. Canadian J. Mathematics 8, 399–404.
+doi:10.4153/CJM-1956-045-5. 10/10; peer reviewed.
+[R9] Ostrom, E. (2009). A General Framework for Analyzing Sustainability of Social-Ecological Systems. Science 325, 419–422.
+doi:10.1126/science.1172133. 9.5/10; peer reviewed.
+[R10] Benzmüller, C., Parent, X. & van der Torre, L. (2020). Designing Normative Theories for Ethical and Legal Reasoning:
+LogiKEy. Artificial Intelligence 287, 103348. doi:10.1016/j.artint.2020.103348. 9.5/10; peer reviewed.
+[R11] de Moura, L. & Ullrich, S. (2021). The Lean 4 Theorem Prover and Programming Language. CADE-28. doi:10.1007/978-
+3-030-79876-5_37. 9.5/10; peer reviewed.
+[R12] Ribeiro, M.T. et al. (2020). Beyond Accuracy: Behavioral Testing of NLP Models with CheckList. ACL.
+doi:10.18653/v1/2020.acl-main.442. 9.5/10; peer reviewed.
+Targeted literature scan; not a comprehensive full-text review. v0.4.1 corrects v0.4’s characterization of the post-work scenario
+following the founder’s clarification on 25 November 2026. U1–U9 remain unchanged; C1–C5 are clarifications and A1–A3
+candidates. No frozen study changed.
+
+
+
+                                                                                   v0.4.1 • 25 NOV 2026 • DRAFT FOR REVIEW     |    13
