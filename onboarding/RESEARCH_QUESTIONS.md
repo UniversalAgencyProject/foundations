@@ -4,7 +4,7 @@ Version 0.1 · proposed 10 December 2026. These question formulations are new re
 
 | ID | Question | Related research direction |
 |---|---|---|
-| ODP-001 | How can Universal Agency and Oneness be formulated precisely as foundations for a comprehensive theory of coexistence? Which ethical and other consequences follow from these premises without circularity, and which require additional assumptions? | CTSP / formalization; foundational v0.4.1 pp. 2–3, 11 |
+| ODP-001 | How can Universal Agency and Shared Existence be formulated precisely as foundations for a comprehensive theory of coexistence? Which ethical and other consequences follow from these premises without circularity, and which require additional assumptions? | CTSP / formalization; foundational v0.4.1 pp. 2–3, 11 |
 | ODP-002 | How should agency and standing be assessed for unfamiliar beings, artificial copies, distributed agents, organisms, cells and ecological relations without unjustified exclusion or double counting? | O2; foundations |
 | ODP-003 | When legitimate claims conflict, what limits and independent grounds justify protective action, and how should responsibility and enforcement be distinguished? | O1/O4/O5; pp. 9–12 |
 | ODP-004 | How can a framework remain stable under power reversal, including a future intelligence much more capable than humanity, without turning capability into authority? | Training Constitution p. 5; alignment / CTSP |
