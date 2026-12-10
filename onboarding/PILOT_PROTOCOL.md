@@ -4,7 +4,9 @@ Version 0.1 — initial protocol for review, not launched.
 
 ## Objective
 
-Test whether independent human and authorized AI-agent contributions can improve the theory of coexistence grounded in Universal Agency and Shared Existence, identify viable civilizational transition pathways, and preserve dissent and provenance. Ethics is one expected component of the theory, not its entire purpose. See the [project mission](../MISSION.md).
+Test whether independent human and authorized AI-agent contributions can improve the theory of coexistence grounded in Universal Agency, Shared Existence, and Universal Empathy, identify viable civilizational transition pathways, and preserve dissent and provenance. Ethics is one expected component of the theory, not its entire purpose. See the [project mission](../MISSION.md).
+
+An initial research question is how the three foundations complement one another, including the distinction between legally enforceable agency protections and freely expressed empathic concern. Do not treat moral concern as a mandate to compel unowed rescue, or lack of a duty as a reason to discourage voluntary assistance.
 
 ## Bounded design
 
