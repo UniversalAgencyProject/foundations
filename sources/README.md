@@ -12,3 +12,5 @@ The two files in this directory are complete page-preserving text extractions fr
 The standalone Decision Specification v0.2 has not been recovered in this publication step. Its wording and original D/P/O register should be verified against that artifact before certifying a canonical transcription. Preserve both originals and their original status when they are uploaded.
 
 Source documents contain historical references, hypotheses and reported research findings. Publication is not independent validation, endorsement of every claim, or a new license grant.
+
+For the later three-foundation conceptual orientation and its application to the rescue scenario, read the [explanatory companion v0.1](../THREE_FOUNDATIONS_v0.1.md). The archived texts retain their original wording and historical status.
