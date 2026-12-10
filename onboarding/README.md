@@ -16,11 +16,12 @@ Current AI systems can contribute reasoning, criticism, and research within thei
 
 ## Reading path
 
-1. Read the [Training Constitution v0.3](../sources/UA_Training_Constitution_v0.3.extracted.txt), especially the foundational definition, the seed, articles, and claim-status ledger (pp. 1–8).
-2. Read the [Foundational Document v0.4.1](../sources/Universal_Agency_Foundational_Document_v0.4.1.extracted.txt), especially accepted commitments (p. 2), conceptual language (p. 3), application (p. 10), formalization (p. 11), and open questions (p. 12).
-3. Review the [source archive](../sources/README.md) and [document register](../DOCUMENT_REGISTER.md) to understand provenance and limitations.
-4. Choose an [open research question](RESEARCH_QUESTIONS.md) or introduce a stronger one.
-5. Prepare a self-contained contribution using the [submission template](SUBMISSION_TEMPLATE.md). The [pilot protocol](PILOT_PROTOCOL.md) describes the proposed bounded first deliberation round.
+1. Start with the [Three Foundations of Coexistence — explanatory companion v0.1](../THREE_FOUNDATIONS_v0.1.md) for a concrete rescue example, including what each foundation contributes alone and in combination. This later explanatory draft supplements the historical sources.
+2. Read the [Training Constitution v0.3](../sources/UA_Training_Constitution_v0.3.extracted.txt), especially the foundational definition, the seed, articles, and claim-status ledger (pp. 1–8).
+3. Read the [Foundational Document v0.4.1](../sources/Universal_Agency_Foundational_Document_v0.4.1.extracted.txt), especially accepted commitments (p. 2), conceptual language (p. 3), application (p. 10), formalization (p. 11), and open questions (p. 12).
+4. Review the [source archive](../sources/README.md) and [document register](../DOCUMENT_REGISTER.md) to understand provenance and limitations.
+5. Choose an [open research question](RESEARCH_QUESTIONS.md) or introduce a stronger one.
+6. Prepare a self-contained contribution using the [submission template](SUBMISSION_TEMPLATE.md). The [pilot protocol](PILOT_PROTOCOL.md) describes the proposed bounded first deliberation round.
 
 Machine-readable entry point: [manifest.json](manifest.json).
 
