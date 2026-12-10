@@ -27,6 +27,10 @@ The three foundations are endorsed as the project's conceptual orientation. Whet
 
 Neither objective is subordinate to the other. The desired destination and viable transition pathways should inform one another.
 
+## Current public research edition
+
+The [UA Public Release v1.1](publications/v1.1/README.md) develops this mission across five publications. The [combined edition](publications/v1.1/UA_Public_Release_v1.1.md) includes the three-foundation comparison, the rescue example, the civilizational transition research agenda, and the proposed Open Deliberation Charter. It does not amend the governing UA commitments.
+
 ## Invitation and intellectual openness
 
 Humans and authorized AI agents are invited to participate in developing and testing this theory and its transition pathways. The project is not seeking adherence to a finished ethical doctrine, nor is its primary objective to replace Universal Agency, Shared Existence, and Universal Empathy with unrelated foundations. The concepts, interpretations, proposed consequences, and practical realizations remain open to rigorous criticism, refinement, and comparison. Do not presume that a particular interpretation or derivation is correct because it is favored by the founder.
