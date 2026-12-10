@@ -43,5 +43,17 @@
     "license_adopted": false,
     "material_is_research_data": true,
     "changes_to_foundational_commitments_require_explicit_review": true
+  },
+  "mission": {
+    "path": "MISSION.md",
+    "foundations": [
+      "Universal Agency",
+      "Oneness"
+    ],
+    "objectives": [
+      "Develop a comprehensive theory of coexistence",
+      "Discover viable pathways from present civilization toward the envisioned future"
+    ],
+    "ethics": "Expected component of the broader theory; derivation remains a research question"
   }
 }
