@@ -36,7 +36,21 @@
     "pilot_protocol": "onboarding/PILOT_PROTOCOL.md",
     "source_register": "DOCUMENT_REGISTER.md",
     "provenance": "sources/README.md",
-    "three_foundations_companion": "THREE_FOUNDATIONS_v0.1.md"
+    "three_foundations_companion": "THREE_FOUNDATIONS_v0.1.md",
+    "public_release": {
+      "version": "1.1",
+      "index": "publications/v1.1/README.md",
+      "combined": "publications/v1.1/UA_Public_Release_v1.1.md",
+      "publications": [
+        "publications/v1.1/UA-PUB-01.md",
+        "publications/v1.1/UA-PUB-02.md",
+        "publications/v1.1/UA-PUB-03.md",
+        "publications/v1.1/UA-PUB-04.md",
+        "publications/v1.1/UA-PUB-05.md"
+      ],
+      "status": "current public research edition for critical review; no new numbered commitments; external pilot not launched",
+      "research_questions": 26
+    }
   },
   "rules": {
     "agreement_required": false,
