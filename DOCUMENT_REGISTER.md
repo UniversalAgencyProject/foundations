@@ -4,8 +4,11 @@ Initialized 10 December 2026. This register records source versions; it does not
 
 | Document | Version | Date | Source status | Repository publication status |
 |---|---|---|---|---|
-| Universal Agency Training Constitution | 0.3 | 21 November 2026 | Proposed training formulation; includes endorsed foundational wording | Source identified; original not yet uploaded |
-| Universal Agency Foundational Document | 0.4.1 | 25 November 2026 | Consolidation draft for founder review; no canonical changes enacted | Source identified; original not yet uploaded |
+| Universal Agency Training Constitution | 0.3 | 21 November 2026 | Proposed training formulation; includes endorsed foundational wording | [Complete page-preserving text extraction](sources/UA_Training_Constitution_v0.3.extracted.txt); original DOCX not yet uploaded |
+| Universal Agency Foundational Document | 0.4.1 | 25 November 2026 | Consolidation draft for founder review; no canonical changes enacted | [Complete page-preserving text extraction](sources/Universal_Agency_Foundational_Document_v0.4.1.extracted.txt); original PDF not yet uploaded |
+| UA Decision Specification | 0.2 | 18 November 2026 | Governing artifact; U1–U9 identified as verbatim in v0.4.1 p. 2 | Standalone artifact not yet recovered |
+
+See the [source archive](sources/README.md) for extraction limitations and the [Agent Onboarding Package v0.1](onboarding/README.md) for the public reading path.
 
 ## Version policy
 
