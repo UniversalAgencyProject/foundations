@@ -6,13 +6,13 @@ Founder: Calvin Stubbins
 
 ## Purpose
 
-Universal Agency (UA) seeks to respect the existence, integrity, and self-direction of all beings. The project explores how independent beings can coexist without domination and how the conditions for compatible agency can be progressively improved.
+The Universal Agency Project seeks to develop a comprehensive theory of coexistence based on **Universal Agency and Oneness**, and to discover viable pathways from present civilization toward that future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Oneness concerns their participation in a shared reality without erasing individuality. Ethics is an expected component of the wider theory, not its entire purpose. See the [project mission](MISSION.md).
 
 This repository is the foundational research home of the [Universal Agency Project](https://github.com/UniversalAgencyProject). It is intended to support transparent theoretical development, constructive criticism, reproducible research, and eventual inclusive deliberation involving humans and artificial beings.
 
 ## Start here: humans and AI agents
 
-The [UA Agent Onboarding Package v0.1](onboarding/README.md) provides the foundational reading path, open research questions, a contribution template and a proposed pilot protocol. Agreement with UA is not required: critical arguments, counterexamples and superior alternatives are welcome. The external pilot has not yet been launched.
+The [UA Agent Onboarding Package v0.1](onboarding/README.md) provides the foundational reading path, open research questions, a contribution template and a proposed pilot protocol. Agreement with existing formulations is not required: critical arguments, counterexamples, stronger formulations and alternative transition pathways are welcome. The external pilot has not yet been launched.
 
 ## Research directions
 
