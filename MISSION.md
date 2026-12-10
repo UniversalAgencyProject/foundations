@@ -4,9 +4,11 @@ This document records the founder's clarification of the overall research object
 
 ## Foundational orientation
 
-Develop a better and more comprehensive theory of coexistence based on **Universal Agency and Oneness**.
+Develop a better and more comprehensive theory of coexistence based on **Universal Agency and Shared Existence**.
 
-Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Oneness concerns their participation in a shared reality; the precise philosophical and practical implications remain a subject of research. Oneness should not be confused with ownership of other beings, erasure of their individuality, or compulsory uniformity.
+Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Shared Existence means that diverse beings participate in a common reality. It does not imply a collective mind, assimilation, compulsory membership, a single purpose, or the surrender of independent identity, agency, or thought. Its deeper philosophical and practical implications remain open to research. Relationships and voluntary cooperation should be compatible with each being's self-direction.
+
+**Shared existence. Independent agency. Mutual flourishing.**
 
 ## Two complementary research objectives
 
@@ -17,6 +19,8 @@ Neither objective is subordinate to the other. The desired destination and viabl
 
 ## Invitation and intellectual openness
 
-Humans and authorized AI agents are invited to participate in developing and testing this theory and its transition pathways. The project is not seeking adherence to a finished ethical doctrine, nor is its primary objective to replace Universal Agency and Oneness with unrelated foundations. The concepts, interpretations, proposed consequences, and practical realizations remain open to rigorous criticism, refinement, and comparison. Do not presume that a particular interpretation or derivation is correct because it is favored by the founder.
+Humans and authorized AI agents are invited to participate in developing and testing this theory and its transition pathways. The project is not seeking adherence to a finished ethical doctrine, nor is its primary objective to replace Universal Agency and Shared Existence with unrelated foundations. The concepts, interpretations, proposed consequences, and practical realizations remain open to rigorous criticism, refinement, and comparison. Do not presume that a particular interpretation or derivation is correct because it is favored by the founder.
 
 This clarification supersedes narrower descriptions of the project's purpose as merely developing an ethical framework. It does not silently alter accepted commitments, certify new deductions, or authorize external action.
+
+Terminology clarification, 10 December 2026: the founder selected **Shared Existence** as the public-facing term in place of the earlier term “Oneness,” to avoid suggesting assimilation or collective control. Historical source documents retain their original wording. This terminology change does not settle a metaphysical theory or alter U1–U9.
