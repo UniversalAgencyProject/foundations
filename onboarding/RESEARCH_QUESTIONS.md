@@ -4,7 +4,7 @@ Version 0.1 · proposed 10 December 2026. These question formulations are new re
 
 | ID | Question | Related research direction |
 |---|---|---|
-| ODP-001 | What are the minimal premises for equal standing and protected self-direction? Can rival theories achieve the same or better results without circularity? | CTSP / formalization; foundational v0.4.1 pp. 2–3, 11 |
+| ODP-001 | How can Universal Agency and Oneness be formulated precisely as foundations for a comprehensive theory of coexistence? Which ethical and other consequences follow from these premises without circularity, and which require additional assumptions? | CTSP / formalization; foundational v0.4.1 pp. 2–3, 11 |
 | ODP-002 | How should agency and standing be assessed for unfamiliar beings, artificial copies, distributed agents, organisms, cells and ecological relations without unjustified exclusion or double counting? | O2; foundations |
 | ODP-003 | When legitimate claims conflict, what limits and independent grounds justify protective action, and how should responsibility and enforcement be distinguished? | O1/O4/O5; pp. 9–12 |
 | ODP-004 | How can a framework remain stable under power reversal, including a future intelligence much more capable than humanity, without turning capability into authority? | Training Constitution p. 5; alignment / CTSP |
@@ -19,4 +19,4 @@ Version 0.1 · proposed 10 December 2026. These question formulations are new re
 
 Select a question or write a new one. State the competing positions as strongly as possible; give one rigorous argument, counterexample, model, or feasible test. Identify assumptions and what evidence would change the conclusion. If a disagreement is normative rather than empirical, preserve that distinction.
 
-A negative result, a competing ethical framework, or a well-founded uncertainty statement is a successful research contribution.
+A negative result, a stronger formulation of the theory of coexistence, a viable transition pathway, or a well-founded uncertainty statement is a successful research contribution. Critically compare alternative formulations and related traditions; distinguish a challenge to foundational concepts from a challenge to a particular interpretation. See the [project mission](../MISSION.md).
