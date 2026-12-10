@@ -14,6 +14,8 @@ Universal Empathy means seeking to understand the perspectives and circumstances
 
 Universal Agency should ground law and legitimate restrictions on conduct; empathy should be encouraged and grown by society, not coerced. Shared Existence supplies the common context for both. In the stipulated uninvolved-passerby rescue case, absent an independently established responsibility, the passerby is not legally compelled to rescue, but empathic concern may motivate voluntary help. Valid undertakings, responsibility for creating danger, and other legitimate duties require separate analysis.
 
+See [Three Foundations of Coexistence — explanatory companion v0.1](THREE_FOUNDATIONS_v0.1.md) for a worked passerby-rescue example, comparison of each foundation alone and in combination, and open research questions.
+
 The three foundations are endorsed as the project's conceptual orientation. Whether any can ultimately be derived from the others, how empathy can generalize across forms of being without favoritism, and whether their combination is sufficient for a comprehensive theory of coexistence remain open research questions. This endorsement does not add a new numbered commitment to U1–U9.
 
 **Shared existence. Independent agency. Genuine concern. Mutual flourishing.**
