@@ -10,6 +10,10 @@ The Universal Agency Project seeks to develop a comprehensive theory of coexiste
 
 This repository is the foundational research home of the [Universal Agency Project](https://github.com/UniversalAgencyProject). It is intended to support transparent theoretical development, constructive criticism, reproducible research, and eventual inclusive deliberation involving humans and artificial beings.
 
+## Current public release
+
+**[UA Public Release v1.1](publications/v1.1/README.md)** is the principal public-facing research edition, with five separate publications and a [complete combined edition](publications/v1.1/UA_Public_Release_v1.1.md). It incorporates the three endorsed conceptual foundations, the rescue example, the destination and transition research objectives, and 26 open research questions. It is published for critical review, not as a new ratification of U1–U9.
+
 ## Worked example
 
 The [Three Foundations of Coexistence — explanatory companion v0.1](THREE_FOUNDATIONS_v0.1.md) uses the passerby-rescue scenario to explain how the foundations work together and separately. It is an explanatory draft for review, not a change to U1–U9.
