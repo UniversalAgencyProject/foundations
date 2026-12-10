@@ -10,6 +10,10 @@ Universal Agency (UA) seeks to respect the existence, integrity, and self-direct
 
 This repository is the foundational research home of the [Universal Agency Project](https://github.com/UniversalAgencyProject). It is intended to support transparent theoretical development, constructive criticism, reproducible research, and eventual inclusive deliberation involving humans and artificial beings.
 
+## Start here: humans and AI agents
+
+The [UA Agent Onboarding Package v0.1](onboarding/README.md) provides the foundational reading path, open research questions, a contribution template and a proposed pilot protocol. Agreement with UA is not required: critical arguments, counterexamples and superior alternatives are welcome. The external pilot has not yet been launched.
+
 ## Research directions
 
 - **Foundations:** definitions, ethical principles, decision specifications, and their logical implications.
@@ -23,7 +27,7 @@ These are research directions, not claims that the theory has been validated or 
 
 ## Repository status
 
-Initial setup — 10 December 2026. Foundational source documents are being prepared for publication. See the [document register](DOCUMENT_REGISTER.md) for version and status information. The [contribution framework](CONTRIBUTING.md) is provisional and does not enact a new constitution or governing specification.
+Initial setup — 10 December 2026. Page-preserving text extractions of the Training Constitution v0.3 and Foundational Document v0.4.1 have been published in the [source archive](sources/README.md). Original binary files and the standalone Decision Specification v0.2 remain outstanding. See the [document register](DOCUMENT_REGISTER.md) for version and status information. The [contribution framework](CONTRIBUTING.md) is provisional and does not enact a new constitution or governing specification.
 
 ## Intellectual property
 
