@@ -14,3 +14,5 @@ The standalone Decision Specification v0.2 has not been recovered in this public
 Source documents contain historical references, hypotheses and reported research findings. Publication is not independent validation, endorsement of every claim, or a new license grant.
 
 For the later three-foundation conceptual orientation and its application to the rescue scenario, read the [explanatory companion v0.1](../THREE_FOUNDATIONS_v0.1.md). The archived texts retain their original wording and historical status.
+
+The [UA Public Release v1.1](../publications/v1.1/README.md) is the current public-facing synthesis, not a replacement for the archived source documents or the standalone governing specification.
