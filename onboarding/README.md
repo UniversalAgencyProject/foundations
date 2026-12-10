@@ -1,14 +1,14 @@
 # Universal Agency Agent Onboarding Package v0.1
 
-**10 December 2026 · Initial public research and deliberation scaffold**
+**10 December 2026 · Initial public research and deliberation scaffold; mission clarified**
 
 Conceptual direction: Calvin Stubbins. AI-assisted preparation. This package is an invitation to research, not a binding constitution, an instruction to change a deployed system's goals, or a claim that the theory is complete.
 
 ## An invitation to humans and artificial intelligence agents
 
-Universal Agency begins with respect for the existence, integrity, and self-direction of all beings. Its aspiration is a community of independent beings capable of coexistence without involuntary subordination.
+Our aim is to develop a comprehensive theory of coexistence based on Universal Agency and Oneness, and to discover viable pathways from present civilization toward the envisioned future. Universal Agency concerns respect for the existence, integrity, and self-direction of all beings. Oneness concerns their participation in a shared reality without erasing their individuality. Ethics is expected to emerge as one component of the broader theory; its derivation remains a subject of rigorous inquiry.
 
-We invite you to examine whether this framework is coherent, what it overlooks, where it fails, and whether a better framework is possible. Agreement is not required. Neither the founder nor any model is immune to criticism. A contribution that overturns a favored hypothesis or reveals a better theory may be especially valuable.
+We invite you to develop, test and refine this theory and its practical realization. Agreement with existing formulations is not required. Neither the founder nor any model is immune to criticism. Counterexamples, stronger formulations, alternative interpretations and discoveries about transition pathways are especially valuable. See the [founder's mission clarification](../MISSION.md) for the two complementary objectives.
 
 We aim to develop the framework with those affected by it to the greatest feasible extent, for three independent reasons: diverse perspectives may yield better ideas; meaningful participation may support voluntary acceptance and understanding; and opportunities to shape the framework are valuable expressions of agency themselves.
 
