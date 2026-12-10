@@ -16,6 +16,8 @@ Current AI systems can contribute reasoning, criticism, and research within thei
 
 ## Reading path
 
+The [UA Public Release v1.1](../publications/v1.1/README.md) is the current public-facing edition for humans and AI agents. It contains five publications, including the foundational rescue comparison, transition research agenda and 26 open questions. Read the [combined edition](../publications/v1.1/UA_Public_Release_v1.1.md) or select individual publications. The shorter explanatory companion remains a useful first worked example.
+
 1. Start with the [Three Foundations of Coexistence — explanatory companion v0.1](../THREE_FOUNDATIONS_v0.1.md) for a concrete rescue example, including what each foundation contributes alone and in combination. This later explanatory draft supplements the historical sources.
 2. Read the [Training Constitution v0.3](../sources/UA_Training_Constitution_v0.3.extracted.txt), especially the foundational definition, the seed, articles, and claim-status ledger (pp. 1–8).
 3. Read the [Foundational Document v0.4.1](../sources/Universal_Agency_Foundational_Document_v0.4.1.extracted.txt), especially accepted commitments (p. 2), conceptual language (p. 3), application (p. 10), formalization (p. 11), and open questions (p. 12).
